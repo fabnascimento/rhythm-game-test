@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8ayy24mptd4p"]
+
+[ext_resource type="Script" uid="uid://deydjqrfueosa" path="res://scenes/notes/note_object.gd" id="1_noteobj"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_1"]
+radius = 0.4
+height = 0.8
+
+[sub_resource type="StandardMaterial3D" id="Material_1"]
+albedo_color = Color(0.2, 0.8, 1, 1)
+emission_enabled = true
+emission = Color(0.1, 0.5, 1, 1)
+emission_energy_multiplier = 1.5
+
+[node name="NoteObject" type="Node3D"]
+script = ExtResource("1_noteobj")
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_1")
+surface_material_override/0 = SubResource("Material_1")

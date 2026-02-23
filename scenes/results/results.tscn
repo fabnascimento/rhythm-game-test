@@ -1,0 +1,55 @@
+[gd_scene load_steps=2 format=3 uid="uid://results_001"]
+
+[ext_resource type="Script" path="res://scenes/results/results.gd" id="1_res"]
+
+[node name="Results" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_res")
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.04, 0.1, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(480, 0)
+theme_override_constants/separation = 22
+
+[node name="Title" type="Label" parent="CenterContainer/VBox"]
+text = "RESULTS"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 48
+
+[node name="Sep" type="HSeparator" parent="CenterContainer/VBox"]
+
+[node name="ScoreLabel" type="Label" parent="CenterContainer/VBox"]
+text = "SCORE\n0"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 36
+
+[node name="MaxComboLabel" type="Label" parent="CenterContainer/VBox"]
+text = "MAX COMBO  0x"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="AccuracyLabel" type="Label" parent="CenterContainer/VBox"]
+text = "ACCURACY  0%"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="RecordLabel" type="Label" parent="CenterContainer/VBox"]
+text = ""
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 24
+modulate = Color(1, 0.9, 0.1, 1)
+
+[node name="Sep2" type="HSeparator" parent="CenterContainer/VBox"]
+
+[node name="BackButton" type="Button" parent="CenterContainer/VBox"]
+text = "BACK TO MENU"
+theme_override_font_sizes/font_size = 22

@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://main_menu_001"]
+
+[ext_resource type="Script" path="res://scenes/main_menu/main_menu.gd" id="1_mm"]
+
+[node name="MainMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_mm")
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.04, 0.1, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(520, 0)
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="CenterContainer/VBox"]
+text = "RHYTHM RACER"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 52
+
+[node name="Subtitle" type="Label" parent="CenterContainer/VBox"]
+text = "Drive the beat."
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+modulate = Color(0.7, 0.7, 0.9, 1)
+
+[node name="Sep" type="HSeparator" parent="CenterContainer/VBox"]
+
+[node name="SongList" type="ItemList" parent="CenterContainer/VBox"]
+custom_minimum_size = Vector2(0, 280)
+theme_override_font_sizes/font_size = 16
+
+[node name="StatusLabel" type="Label" parent="CenterContainer/VBox"]
+text = "Scanning songs..."
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 13
+modulate = Color(0.8, 0.8, 0.8, 1)
+autowrap_mode = 3
+
+[node name="PlayButton" type="Button" parent="CenterContainer/VBox"]
+text = "PLAY"
+disabled = true
+theme_override_font_sizes/font_size = 24
